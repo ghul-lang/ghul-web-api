@@ -5,7 +5,7 @@ namespace Test is
     use System.Net.Http.HttpResponseMessage
     use System.Net.HttpStatusCode
     use Text.Encoding
-    use Tasks.Thread
+    use System.Threading.Thread
 
     class Failure: Ghul.Exception is
         init(message: string) is
