@@ -3,7 +3,7 @@
   "isRoot": true,
   "tools": {
     "ghul.compiler": {
-      "version": "97.27.0",
+      "version": "97.29.10",
       "commands": [
         "ghul-compiler"
       ],
